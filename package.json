@@ -1,6 +1,6 @@
 {
   "name": "expo-playtimeads-ads",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Expo playtimeads Module created by Vishal Chaubey",
   "keywords": [
     "react-native",
@@ -8,13 +8,13 @@
     "expo-playtimeads-ads",
     "ExpoplaytimeadsAds"
   ],
-  "homepage": "https://github.com/ivishalchaubey/expo-playtimeads-ads#readme",
+  "homepage": "https://github.com/codsode/playtimeads-package#readme",
   "bugs": {
-    "url": "https://github.com/ivishalchaubey/expo-playtimeads-ads/issues"
+    "url": "https://github.com/codsode/playtimeads-package/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ivishalchaubey/expo-playtimeads-ads.git"
+    "url": "git+https://github.com/codsode/playtimeads-package.git"
   },
   "license": "MIT",
   "author": "Vishal Chaubey <vishalchaubey0011@gmail.com> (https://github.com/ivishalchaubey)",
