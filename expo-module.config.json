@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoPlaytimeAdsModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.playtimeads.ExpoPlaytimeAdsModule"]
+  }
+}
